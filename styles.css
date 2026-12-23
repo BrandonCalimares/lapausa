@@ -56,7 +56,7 @@ p {
 }
 
 section {
-  padding: 6rem 8rem;
+  padding: 7rem 9rem;
 }
 
 header {
@@ -313,4 +313,107 @@ hr {
   font-family: 'DM Serif Display', serif;
   color: var(--gris);
   font-size: 2.25rem;
+}
+
+/* Kits */
+
+#kits {
+  background-color: var(--crema);
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.kits-container {
+  display: flex;
+  gap: 8rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.kit {
+  width: fit-content;
+}
+
+.kit-rect {
+  width: 25rem;
+  height: 30rem;
+  border-radius: 40px;
+  background-color: var(--kraft);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.kit-img {
+  height: 34rem;
+}
+
+.kit-titulo {
+  font-family: 'DM Serif Display', serif;
+  color: var(--tinta);
+  font-size: 2.75rem;
+  font-weight: normal;
+}
+
+.kit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: last baseline;
+  width: 100%;
+}
+
+.kit-precios {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.kit-precio {
+  font-family: 'DM Serif Display', serif;
+  color: var(--tinta);
+  font-size: 2.25rem;
+}
+
+.kit-precio-viejo {
+  font-family: 'DM Serif Display', serif;
+  color: var(--gris);
+  font-size: 1.5rem;
+  text-decoration: line-through;
+}
+
+.kit-precios span {
+  line-height: 1;
+}
+
+.kit p {
+  color: var(--gris);
+  font-size: 1.125rem;
+}
+
+.kit-detalles {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.kit-btn {
+  background-color: var(--btn);
+  padding: 0.75rem 1rem;
+  border-radius: 35px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--papel);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.25rem;
+  transition: filter 0.1s ease-in-out;
+  gap: 0.5rem;
+}
+
+.kit-btn:hover {
+  filter: brightness(1.1);
 }
