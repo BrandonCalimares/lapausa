@@ -1,0 +1,250 @@
+@font-face {
+  font-family: "DM Serif Display";
+  src: url("fonts/DMSerifDisplay.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/DMSans.ttf") format("truetype");
+}
+
+:root {
+  --yerba: #2f4a2c;
+  --monte: #24391f;
+  --crema: #f4f1e4;
+  --papel: #fbfaf3;
+  --kraft: #c49d72;
+  --brote: #a9c897;
+  --tinta: #1f2a1e;
+  --gris: #5b6656;
+  --linea: #dad8c6;
+  --btn: #83b964;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--papel);
+}
+
+h1 {
+  font-family: "DM Serif Display", serif;
+  color: var(--monte);
+  font-size: 8rem;
+  font-weight: normal;
+}
+
+h2 {
+  font-family: "DM Serif Display", serif;
+  color: var(--tinta);
+  font-size: 4rem;
+  font-weight: normal;
+}
+
+p {
+  font-family: "DM Sans", sans-serif;
+  color: var(--tinta);
+  font-size: 1.25rem;
+}
+
+section {
+  padding: 6rem 8rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 2rem 0.5rem 1.5rem;
+  background-color: var(--crema);
+  position: fixed;
+  width: 100%;
+  border-bottom: 1px solid var(--linea);
+  z-index: 100;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+}
+
+header nav ul {
+  display: flex;
+  gap: 2.25rem;
+}
+
+header a {
+  display: inline-block;
+  text-decoration: none;
+  font-family: "DM Sans", sans-serif;
+  color: var(--tinta);
+  font-weight: 500;
+  font-size: 1.125rem;
+  transition: transform 0.1s ease-in-out;
+}
+
+header a:hover {
+  transform: scale(1.05);
+  filter: brightness(2);
+}
+
+li {
+  list-style: none;
+}
+
+/* Inicio */
+
+.inicio-link-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: transform 0.1s ease-in-out;
+}
+
+.inicio-link-container:hover {
+  transform: scale(1.05);
+  filter: brightness(1.5);
+}
+
+.logo-header {
+  height: 2.75rem;
+}
+
+.inicio-link {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.9rem;
+  color: var(--tinta);
+}
+
+#inicio {
+  background-image:
+    linear-gradient(to left, transparent 0%, var(--papel) 100%),
+    url("imgs/bg.jpg");
+  background-size: cover;
+  background-position: left;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.logo {
+  height: 20rem;
+}
+
+.eslogan {
+  text-transform: uppercase;
+  width: 100%;
+  text-align: center;
+  font-size: 1.5rem;
+  letter-spacing: 0.5em;
+}
+
+.mates-link {
+  text-decoration: none;
+  color: var(--tinta);
+  font-family: "DM Sans", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.35rem;
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--papel);
+  padding: 0.5rem 1rem 0.5rem 1.5rem;
+  border-radius: 35px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.mates-link:hover {
+  transform: translateX(-50%) scale(1.05);
+  transition: transform 0.1s ease-in-out;
+}
+
+/* Mates */
+
+#mates {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+.mates-container {
+  display: flex;
+  gap: 5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.mate {
+  width: fit-content;
+}
+
+.mate-rect {
+  width: 24rem;
+  height: 13rem;
+  border-radius: 40px;
+  background-color: var(--brote);
+}
+
+.mate-header {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.mate-titulo {
+  font-family: "DM Serif Display", serif;
+  color: var(--tinta);
+  font-size: 2.75rem;
+  font-weight: normal;
+}
+
+.mate-precio {
+  font-family: "DM Serif Display", serif;
+  color: var(--tinta);
+  font-size: 2.25rem;
+}
+
+.mate p {
+  color: var(--gris);
+  font-size: 1.125rem;
+}
+
+.mate-btn {
+  background-color: var(--btn);
+  padding: 0.75rem 1rem;
+  border-radius: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+  color: var(--papel);
+  font-family: "DM Sans", sans-serif;
+  margin-top: 1.5rem;
+  font-size: 1.25rem;
+  width: 100%;
+  transition: filter 0.1s ease-in-out;
+}
+
+.mate-btn:hover {
+  filter: brightness(1.1);
+}
+
+.mates-footer {
+  font-family: "DM Sans", sans-serif;
+  color: var(--gris);
+  font-size: 1rem;
+  text-align: center;
+}
