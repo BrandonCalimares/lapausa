@@ -429,7 +429,7 @@ hr {
 
 .faq details {
   border-top: 2px solid var(--linea);
-  padding: 1.5rem 0.5rem 2.5rem;
+  padding: 2rem 0.5rem 2rem;
 }
 
 .faq details:last-child {
@@ -475,4 +475,111 @@ hr {
   font-size: 1.25rem;
   line-height: 1.35;
   color: var(--gris);
+}
+
+/* Footer */
+
+footer {
+  background-color: var(--yerba);
+}
+
+footer h4 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 4.75rem;
+  font-weight: normal;
+  color: var(--papel);
+}
+
+footer h5 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.75rem;
+  font-weight: normal;
+  color: var(--papel);
+}
+
+.footer-container {
+  padding: 3rem 6rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.footer-logo {
+  height: 10rem;
+}
+
+.footer-eslogan {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  color: var(--papel);
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 0.45em;
+}
+
+.escribinos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.escribinos p {
+  color: var(--linea);
+  font-size: 1rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.footer-link {
+  color: var(--papel);
+  background-color: var(--tinta);
+  padding: 0.25rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  height: fit-content;
+  transition:
+    background 0.1s ease-in-out,
+    color 0.1s ease-in-out;
+}
+
+.footer-link:hover {
+  color: var(--yerba);
+  background-color: var(--papel);
+}
+
+footer hr {
+  margin: 0;
+  background-color: var(--gris);
+}
+
+.footer-bottom {
+  padding: 2rem 3rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-bottom p,
+.footer-bottom a {
+  color: var(--linea);
+}
+
+.footer-bottom a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
 }
