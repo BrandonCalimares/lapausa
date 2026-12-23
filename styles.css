@@ -322,6 +322,7 @@ hr {
   display: flex;
   flex-direction: column;
   gap: 3rem;
+  padding-bottom: 11rem;
 }
 
 .kits-container {
@@ -416,4 +417,62 @@ hr {
 
 .kit-btn:hover {
   filter: brightness(1.1);
+}
+
+/* Preguntas frecuentes */
+
+#preguntas {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.faq details {
+  border-top: 2px solid var(--linea);
+  padding: 1.5rem 0.5rem 2.5rem;
+}
+
+.faq details:last-child {
+  border-bottom: 2px solid var(--linea);
+}
+
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: '+';
+  font-family: 'DM Sans', sans-serif;
+  font-size: 2.5rem;
+  line-height: 1;
+  color: var(--tinta);
+  padding-right: 0.75rem;
+}
+
+.faq details[open] summary::after {
+  content: '−';
+}
+
+.faq h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.25rem;
+  font-weight: normal;
+  color: var(--tinta);
+}
+
+.faq p {
+  margin-top: 1.25rem;
+  max-width: 48rem;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  color: var(--gris);
 }
