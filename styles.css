@@ -1,11 +1,11 @@
 @font-face {
-  font-family: 'DM Serif Display';
-  src: url('fonts/DMSerifDisplay.ttf') format('truetype');
+  font-family: "DM Serif Display";
+  src: url("fonts/DMSerifDisplay.ttf") format("truetype");
 }
 
 @font-face {
-  font-family: 'DM Sans';
-  src: url('fonts/DMSans.ttf') format('truetype');
+  font-family: "DM Sans";
+  src: url("fonts/DMSans.ttf") format("truetype");
 }
 
 :root {
@@ -36,21 +36,21 @@ body {
 }
 
 h1 {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   color: var(--monte);
   font-size: 8rem;
   font-weight: normal;
 }
 
 h2 {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   color: var(--tinta);
   font-size: 4rem;
   font-weight: normal;
 }
 
 p {
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
   color: var(--tinta);
   font-size: 1.25rem;
 }
@@ -83,7 +83,7 @@ header nav ul {
 header a {
   display: inline-block;
   text-decoration: none;
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
   color: var(--tinta);
   font-weight: 500;
   font-size: 1.125rem;
@@ -125,7 +125,7 @@ hr {
 }
 
 .inicio-link {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   font-size: 1.9rem;
   color: var(--tinta);
 }
@@ -133,9 +133,9 @@ hr {
 #inicio {
   background-image:
     linear-gradient(to left, transparent 0%, var(--papel) 100%),
-    url('imgs/bg.jpg');
+    url("imgs/bg.webp");
   background-size: cover;
-  background-position: left;
+  background-position: right;
   background-repeat: no-repeat;
   height: 100vh;
   display: flex;
@@ -158,7 +158,7 @@ hr {
 .mates-link {
   text-decoration: none;
   color: var(--tinta);
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -224,14 +224,14 @@ hr {
 }
 
 .mate-titulo {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   color: var(--tinta);
   font-size: 2.75rem;
   font-weight: normal;
 }
 
 .mate-precio {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   color: var(--tinta);
   font-size: 2.25rem;
 }
@@ -250,7 +250,7 @@ hr {
   justify-content: space-between;
   text-decoration: none;
   color: var(--papel);
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
   margin-top: 1.5rem;
   font-size: 1.25rem;
   width: 100%;
@@ -262,14 +262,14 @@ hr {
 }
 
 .mates-footer {
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
   color: var(--gris);
   font-size: 1rem;
   text-align: center;
 }
 
 .accesorios-text {
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
   color: var(--tinta);
   font-size: 1.5rem;
 }
@@ -303,14 +303,14 @@ hr {
 }
 
 .accesorio-titulo {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   color: var(--tinta);
   font-size: 2.75rem;
   font-weight: normal;
 }
 
 .accesorio-precio {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   color: var(--gris);
   font-size: 2.25rem;
 }
@@ -352,7 +352,7 @@ hr {
 }
 
 .kit-titulo {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   color: var(--tinta);
   font-size: 2.75rem;
   font-weight: normal;
@@ -372,13 +372,13 @@ hr {
 }
 
 .kit-precio {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   color: var(--tinta);
   font-size: 2.25rem;
 }
 
 .kit-precio-viejo {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   color: var(--gris);
   font-size: 1.5rem;
   text-decoration: line-through;
@@ -409,7 +409,7 @@ hr {
   align-items: center;
   text-decoration: none;
   color: var(--papel);
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
   font-size: 1.25rem;
   transition: filter 0.1s ease-in-out;
   gap: 0.5rem;
@@ -450,8 +450,8 @@ hr {
 }
 
 .faq summary::after {
-  content: '+';
-  font-family: 'DM Sans', sans-serif;
+  content: "+";
+  font-family: "DM Sans", sans-serif;
   font-size: 2.5rem;
   line-height: 1;
   color: var(--tinta);
@@ -459,11 +459,11 @@ hr {
 }
 
 .faq details[open] summary::after {
-  content: '−';
+  content: "−";
 }
 
 .faq h3 {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   font-size: 2.25rem;
   font-weight: normal;
   color: var(--tinta);
@@ -484,14 +484,14 @@ footer {
 }
 
 footer h4 {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   font-size: 4.75rem;
   font-weight: normal;
   color: var(--papel);
 }
 
 footer h5 {
-  font-family: 'DM Serif Display', serif;
+  font-family: "DM Serif Display", serif;
   font-size: 2.75rem;
   font-weight: normal;
   color: var(--papel);
@@ -515,7 +515,7 @@ footer h5 {
 }
 
 .footer-eslogan {
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
   font-size: 1rem;
   color: var(--papel);
   text-transform: uppercase;
@@ -582,4 +582,357 @@ footer hr {
 
 .footer-bottom a:hover {
   text-decoration: underline;
+}
+
+@media (max-width: 1200px) {
+  section {
+    padding-inline: 4rem;
+  }
+
+  h1 {
+    font-size: 7rem;
+  }
+
+  #inicio {
+    justify-content: center;
+    background-image:
+      linear-gradient(
+        to bottom,
+        color-mix(in srgb, var(--papel) 40%, transparent) 0%,
+        var(--papel) 100%
+      ),
+      url("imgs/bg.webp");
+  }
+
+  .eslogan {
+    font-size: 1.3rem;
+  }
+
+  .mates-container,
+  .accesorios-container,
+  .kits-container {
+    gap: 3.5rem;
+  }
+
+  .mates-container,
+  .kits-container {
+    gap: 8rem 3.5rem;
+  }
+
+  .mate-rect {
+    width: 22rem;
+  }
+
+  .kit-rect {
+    width: 22rem;
+  }
+
+  .footer-bottom p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 900px) {
+  h1 {
+    font-size: clamp(4.25rem, 15vw, 6rem);
+  }
+
+  h2 {
+    font-size: clamp(3rem, 9vw, 4rem);
+  }
+
+  section {
+    padding: 5rem 2.5rem;
+  }
+
+  header {
+    padding-inline: 1.25rem;
+  }
+
+  header nav ul {
+    gap: 1.25rem;
+  }
+
+  #inicio {
+    height: 100svh;
+    gap: 1.25rem;
+  }
+
+  .logo {
+    height: clamp(10rem, 28vw, 14rem);
+  }
+
+  .eslogan {
+    font-size: clamp(0.9rem, 3vw, 1.25rem);
+  }
+
+  .mates-header,
+  .kits-header {
+    margin-bottom: 3.5rem;
+  }
+
+  .mates-container,
+  .kits-container {
+    gap: 9rem;
+  }
+
+  .accesorios-container {
+    gap: 5rem;
+  }
+
+  .mate,
+  .kit {
+    width: min(100%, 25rem);
+  }
+
+  .mate-rect,
+  .kit-rect {
+    width: 100%;
+  }
+
+  .accesorio {
+    width: min(100%, 32rem);
+  }
+
+  .accesorio-rect {
+    width: min(15rem, 42vw);
+  }
+
+  .footer-container {
+    padding-inline: 3rem;
+  }
+
+  footer h4 {
+    font-size: 3.75rem;
+    font-size: clamp(2rem, 8vw, 4rem);
+  }
+
+  .footer-logo {
+    height: 8rem;
+  }
+
+  .footer-eslogan {
+    font-size: clamp(0.7rem, 1.5vw, 0.8rem);
+  }
+
+  .footer-bottom {
+    padding-inline: 1rem;
+  }
+
+  .footer-bottom p {
+    font-size: 1rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: clamp(3.25rem, 18vw, 4.75rem);
+  }
+
+  h2 {
+    font-size: 3rem;
+  }
+
+  p {
+    font-size: 1.05rem;
+  }
+
+  section {
+    padding: 4.25rem 1.25rem;
+  }
+
+  header {
+    min-height: 4.25rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .inicio-link-container {
+    gap: 0.5rem;
+  }
+
+  .logo-header {
+    height: 2.25rem;
+  }
+
+  .inicio-link {
+    font-size: 1.35rem;
+  }
+
+  header nav ul {
+    gap: 0.75rem;
+  }
+
+  header a {
+    font-size: 0.9rem;
+  }
+
+  #inicio {
+    min-height: 100svh;
+    height: auto;
+    flex-direction: column;
+    padding-top: 7rem;
+    background-position: 94% center;
+  }
+
+  .logo {
+    height: clamp(8.5rem, 38vw, 11rem);
+  }
+
+  .eslogan {
+    letter-spacing: 0.28em;
+  }
+
+  .mates-link {
+    bottom: 1.5rem;
+    white-space: nowrap;
+  }
+
+  #mates,
+  #kits,
+  #preguntas {
+    gap: 3rem;
+  }
+
+  .mates-header {
+    margin-bottom: 5rem;
+  }
+
+  .kits-header {
+    margin-bottom: 1rem;
+  }
+
+  .accesorios-container {
+    width: 100%;
+    gap: 2.5rem;
+  }
+
+  .kits-container,
+  .mates-container {
+    width: 100%;
+    gap: 12rem;
+  }
+  .mate,
+  .kit {
+    width: 100%;
+  }
+
+  .mate-rect {
+    height: min(13rem, 55vw);
+  }
+
+  .mate-img {
+    height: min(16rem, 65vw);
+  }
+
+  .mate-titulo,
+  .kit-titulo,
+  .accesorio-titulo {
+    font-size: 2.2rem;
+  }
+
+  .mate-precio,
+  .kit-precio,
+  .accesorio-precio {
+    font-size: 1.9rem;
+  }
+
+  .accesorios-container {
+    margin-top: 0;
+  }
+
+  .accesorio {
+    width: 100%;
+    gap: 1.25rem;
+  }
+
+  .accesorio-header {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .accesorio-rect {
+    width: 42%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .accesorio-img {
+    height: 115%;
+  }
+
+  #kits {
+    padding-bottom: 5rem;
+  }
+
+  .kit-rect {
+    height: min(30rem, 112vw);
+  }
+
+  .kit-img {
+    height: min(34rem, 122vw);
+  }
+
+  .kit-detalles {
+    gap: 1rem;
+  }
+
+  .kit-btn,
+  .mate-btn {
+    font-size: 1.05rem;
+  }
+
+  .faq details {
+    padding: 1.5rem 0.25rem;
+  }
+
+  .faq h3 {
+    font-size: 1.65rem;
+  }
+
+  .faq p {
+    font-size: 1.05rem;
+  }
+
+  .footer-container {
+    padding: 3rem 1.25rem;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  .footer-logo-container {
+    justify-content: center;
+  }
+
+  .footer-logo {
+    height: 7rem;
+  }
+
+  footer h4 {
+    font-size: 3.25rem;
+  }
+
+  footer h5 {
+    font-size: 2.25rem;
+  }
+
+  .footer-eslogan {
+    letter-spacing: 0.25em;
+  }
+
+  .escribinos {
+    align-items: center;
+  }
+
+  .footer-bottom {
+    padding: 1.5rem 1.25rem;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  .footer-bottom p {
+    font-size: 0.95rem;
+  }
 }
