@@ -696,6 +696,7 @@ footer hr {
 
   .accesorio-rect {
     width: min(15rem, 42vw);
+    height: min(15rem, 42vw);
   }
 
   .footer-container {
@@ -810,7 +811,7 @@ footer hr {
   .kits-container,
   .mates-container {
     width: 100%;
-    gap: 12rem;
+    gap: 10rem;
   }
   .mate,
   .kit {
@@ -852,9 +853,8 @@ footer hr {
   }
 
   .accesorio-rect {
-    width: 42%;
-    height: auto;
-    aspect-ratio: 1;
+    width: 30vw;
+    height: 30vw;
   }
 
   .accesorio-img {
