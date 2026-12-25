@@ -80,6 +80,19 @@ header nav ul {
   gap: 2.25rem;
 }
 
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: var(--tinta);
+  cursor: pointer;
+}
+
+.menu-toggle:focus-visible {
+  outline: 2px solid var(--tinta);
+  outline-offset: 3px;
+}
+
 header a {
   display: inline-block;
   text-decoration: none;
@@ -313,6 +326,44 @@ hr {
   font-family: "DM Serif Display", serif;
   color: var(--gris);
   font-size: 2.25rem;
+}
+
+.accesorio-btn {
+  width: 12rem;
+  min-width: 0;
+  margin-top: 1.25rem;
+  padding: 0.75rem 1rem;
+  border-radius: 35px;
+  background-color: var(--btn);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: var(--papel);
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.25rem;
+  line-height: 1;
+  transition:
+    filter 0.1s ease-in-out,
+    transform 0.1s ease-in-out;
+}
+
+.accesorio-btn svg {
+  flex-shrink: 0;
+}
+
+.accesorio-btn:hover {
+  filter: brightness(1.1);
+}
+
+.accesorio-btn:active {
+  transform: scale(0.98);
+}
+
+.accesorio-btn:focus-visible {
+  outline: 3px solid var(--tinta);
+  outline-offset: 3px;
 }
 
 /* Kits */
@@ -699,6 +750,10 @@ footer hr {
     height: min(15rem, 42vw);
   }
 
+  .accesorio-btn {
+    width: min(13rem, 54vw);
+  }
+
   .footer-container {
     padding-inline: 3rem;
   }
@@ -760,12 +815,72 @@ footer hr {
     font-size: 1.35rem;
   }
 
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0.25rem;
+  }
+
+  header nav {
+    display: block;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    padding: 0.25rem 0;
+    overflow: hidden;
+    background-color: var(--crema);
+    border-bottom: 1px solid var(--linea);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-0.5rem);
+    clip-path: inset(0 0 100% 0);
+    transition:
+      clip-path 0.25s ease,
+      opacity 0.2s ease,
+      transform 0.25s ease,
+      visibility 0s linear 0.25s;
+  }
+
+  header nav.is-open {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+    clip-path: inset(0);
+    transition:
+      clip-path 0.25s ease,
+      opacity 0.2s ease,
+      transform 0.25s ease,
+      visibility 0s;
+  }
+
   header nav ul {
-    gap: 0.75rem;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  header nav li + li {
+    border-top: 1px solid var(--linea);
+  }
+
+  header nav a {
+    display: block;
+    padding: 0.9rem 1.25rem;
   }
 
   header a {
     font-size: 0.9rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    header nav,
+    header nav.is-open {
+      transition: none;
+    }
   }
 
   #inicio {
@@ -805,7 +920,7 @@ footer hr {
 
   .accesorios-container {
     width: 100%;
-    gap: 2.5rem;
+    gap: 4.5rem;
   }
 
   .kits-container,
@@ -859,6 +974,20 @@ footer hr {
 
   .accesorio-img {
     height: 115%;
+  }
+
+  .accesorio-btn {
+    width: 11rem;
+    max-width: 100%;
+    min-height: 2.5rem;
+    margin-top: 0.75rem;
+    padding: 0.65rem 0.85rem;
+    font-size: 1.05rem;
+  }
+
+  .accesorio-btn svg {
+    width: 20px;
+    height: 20px;
   }
 
   #kits {

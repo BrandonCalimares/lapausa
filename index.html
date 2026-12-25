@@ -16,9 +16,17 @@
             <img src="imgs/logo.webp" alt="la pausa" class="logo-header">
             <p class="inicio-link">la pausa</p>
         </a>
-        <nav>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="main-nav">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </button>
+        <nav id="main-nav">
             <ul>
                 <li><a href="#mates">Mates</a></li>
+                <li><a href="#accesorios">Accesorios</a></li>
                 <li><a href="#kits">Kits</a></li>
                 <li><a href="#preguntas">Preguntas</a></li>
             </ul>
@@ -115,9 +123,12 @@
             </div>
             <p class="mates-footer">Precios en pesos uruguayos, IVA incluido. Cada calabaza es única, así que el tuyo
                 puede variar un poco de la foto.</p>
-            <hr>
+            <hr id="accesorios">
 
-            <p class="accesorios-text">Con cualquier mate, súmale:</p>
+            <div>
+                <h2>accesorios</h2>
+                <p>Para sumar a tu mate, o comprar solos.</p>
+            </div>
 
             <div class="accesorios-container">
                 <article class="accesorio">
@@ -127,6 +138,17 @@
                     <div class="accesorio-header">
                         <h3 class="accesorio-titulo">Bombilla</h3>
                         <span class="accesorio-precio">$790</span>
+                        <a href="https://wa.me/59894572656?text=Hola%20quiero%20consultar%20por%20Bombilla"
+                            target="_blank" rel="noopener noreferrer" class="accesorio-btn">Consultar
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-brand-whatsapp">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+                                <path
+                                    d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+                            </svg></a>
                     </div>
                 </article>
 
@@ -136,7 +158,18 @@
                     </div>
                     <div class="accesorio-header">
                         <h3 class="accesorio-titulo">Posamate</h3>
-                        <span class="accesorio-precio">$400</span>
+                        <span class="accesorio-precio">$500</span>
+                        <a href="https://wa.me/59894572656?text=Hola%20quiero%20consultar%20por%20Posamate"
+                            target="_blank" rel="noopener noreferrer" class="accesorio-btn">Consultar
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-brand-whatsapp">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+                                <path
+                                    d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+                            </svg></a>
                     </div>
                 </article>
             </div>
@@ -329,6 +362,29 @@
                     target="_blank">@brandoncalimares</a> </p>
         </section>
     </footer>
+    <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+        const mainNav = document.querySelector("#main-nav");
+
+        if (menuToggle && mainNav) {
+            const closeMenu = () => {
+                mainNav.classList.remove("is-open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Abrir menú");
+            };
+
+            menuToggle.addEventListener("click", () => {
+                const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+                mainNav.classList.toggle("is-open", !isOpen);
+                menuToggle.setAttribute("aria-expanded", String(!isOpen));
+                menuToggle.setAttribute("aria-label", isOpen ? "Abrir menú" : "Cerrar menú");
+            });
+
+            mainNav.querySelectorAll("a").forEach((link) => {
+                link.addEventListener("click", closeMenu);
+            });
+        }
+    </script>
 </body>
 
 </html>
